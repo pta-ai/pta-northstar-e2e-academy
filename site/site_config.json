@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "tenantId": "23550281-e4b1-4cd2-b426-e1939a065ad3",
+  "templateId": "riverbend_core",
+  "siteName": "Northstar E2E Academy",
+  "tagline": "School community updates and resources",
+  "brand": {
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#10b981",
+    "fontHeading": "Poppins",
+    "fontBody": "Inter"
+  },
+  "contact": {
+    "email": "pta-e2e@harshit-garg.com"
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "blocks": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "heading": "Northstar E2E Academy",
+          "body": "Welcome to our official PTA site."
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "blocks": [
+        {
+          "id": "about",
+          "type": "section",
+          "heading": "About Us",
+          "body": "We support families, educators, and students."
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "blocks": [
+        {
+          "id": "contact",
+          "type": "cta",
+          "heading": "Contact",
+          "body": "Reach out for support and questions.",
+          "ctaText": "Email Us",
+          "ctaHref": "mailto:pta-e2e@harshit-garg.com"
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy",
+      "blocks": [
+        {
+          "id": "privacy",
+          "type": "section",
+          "heading": "Privacy",
+          "body": "We respect your privacy and protect your information."
+        }
+      ]
+    }
+  ]
+}
